@@ -1,4 +1,25 @@
-target/
-.vscode/
+# Java / Maven build output
+/target/
+
+# Node / Vite
+**/node_modules/
+/frontend/dist/
+/dist/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDEs
 .idea/
+.vscode/
 *.iml
+
+# Logs and coverage
+*.log
+coverage/
+
+# Operating system files
+.DS_Store
+Thumbs.db
