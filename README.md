@@ -1,5 +1,7 @@
 # Cerca Madrid
 
+[![CI](https://github.com/lesyeuxdekey/madrid-help/actions/workflows/ci.yml/badge.svg)](https://github.com/lesyeuxdekey/madrid-help/actions/workflows/ci.yml)
+
 **Help open now in Madrid.** A web app concept to help people experiencing homelessness find nearby food, shelter, shower and clothing resources that are open at the time they search. The experience is designed to be quick, readable and usable without creating an account.
 
 > [!WARNING]
