@@ -146,6 +146,10 @@ The next-opening endpoint is separate from the open-now filter: a closed place i
 - Opening time is inclusive; closing time is exclusive.
 - The application uses an injected `Clock` configured for Madrid time, which also makes time-dependent tests deterministic.
 
+## Architecture
+
+The current request flow and the responsibilities of the frontend, REST API, service layer, repository and development database are documented in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), including a Mermaid diagram.
+
 ## Project structure
 
 ```text
